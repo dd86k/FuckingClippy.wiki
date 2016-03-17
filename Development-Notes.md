@@ -34,6 +34,7 @@ Images resources.
 
 ## Small notes
 
+- Welcome to hell.
 - On Windows, [Accelerated Keys](https://msdn.microsoft.com/en-us/library/windows/desktop/ms646335(v=vs.85).aspx) only display when the menu is opened using the keyboard.
 
 ## FAQ
