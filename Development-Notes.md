@@ -26,7 +26,9 @@ Images resources.
 | --- | --- |
 | Animation.cs | Animation Manager |
 | CultureManager.cs | Locale/Culture Manager |
+| DialogSystem.cs | Dialog system |
 | Programs.cs | Starting point |
+| Settings.cs | Settings Manager |
 | TransparentForm.cs | Transparent WinForm Implementation |
 | Utils.cs | General Utilities |
 
