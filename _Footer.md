@@ -1,0 +1,1 @@
+Copyright © Microsoft 1997-2003 for their Clippit (Clippy) Office Assistant.
